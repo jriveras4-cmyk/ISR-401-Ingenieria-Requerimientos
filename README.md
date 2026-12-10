@@ -1,23 +1,39 @@
 # Ingeniería de Requerimientos (ISR-401) — Portafolio
 
-## EV-PRAC-01 · Evaluación de la Unidad I
+Estudiante: Rivera Suarez Jonathan Javier · 4.º nivel · Paralelo B
 
-Transcripción fiel en LaTeX de la prueba escrita a mano. Las fotografías de las hojas están en `EV-PRAC-01/evidencias/`.
+Cada evaluación está en su propia carpeta. Las fotografías de las hojas escritas a mano están en `evidencias/` dentro de cada carpeta.
+
+## Requisitos para compilar
 
 | Elemento | Valor |
 |---|---|
 | Compilador | `pdflatex` (TeX Live 2023 o superior, o MiKTeX) |
-| Archivo principal | `EV-PRAC-01/main.tex` |
-| Salida | `EV-PRAC-01/main.pdf` |
-| Dependencias (paquetes) | `inputenc`, `fontenc`, `babel` (spanish), `geometry`, `array`, `longtable`, `enumitem` |
+| Orden | `pdflatex main.tex` dos veces (la segunda pasada resuelve tablas largas y el total de páginas) |
 
-### Orden de comandos
+## EV-PRAC-01 · Evaluación de la Unidad I
+
+- Archivo principal: `EV-PRAC-01/main.tex` → salida `EV-PRAC-01/main.pdf`
+- Dependencias: `inputenc`, `fontenc`, `geometry`, `array`, `longtable`, `xcolor`, `hyperref`
 
 ```bash
 git clone https://github.com/jriveras4-cmyk/ISR-401-Ingenieria-Requerimientos.git
 cd ISR-401-Ingenieria-Requerimientos/EV-PRAC-01
 pdflatex main.tex
-pdflatex main.tex   # segunda pasada para longtable
+pdflatex main.tex
 ```
 
-En Overleaf: subir la carpeta `EV-PRAC-01`, compilador **pdfLaTeX**, documento principal `main.tex`.
+## EV-PRAC-02 · Evaluación práctica 02
+
+- Archivo principal: `EV-PRAC-02/main.tex` → salida `EV-PRAC-02/main.pdf`
+- Archivo adicional: `EV-PRAC-02/logo-uteq.png` (logo de la portada)
+- Dependencias: `inputenc`, `fontenc`, `mathptmx`, `geometry`, `graphicx`, `array`, `longtable`, `colortbl`, `xcolor`, `fancyhdr`, `lastpage`, `needspace`, `hyperref`
+
+```bash
+git clone https://github.com/jriveras4-cmyk/ISR-401-Ingenieria-Requerimientos.git
+cd ISR-401-Ingenieria-Requerimientos/EV-PRAC-02
+pdflatex main.tex
+pdflatex main.tex
+```
+
+En Overleaf: subir la carpeta de la evaluación, compilador **pdfLaTeX**, documento principal `main.tex`.
